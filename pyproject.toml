@@ -1,0 +1,25 @@
+[project]
+name = "py-sql-sandbox"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Flora Thiebaut",email = "flora.thiebaut@sdsc.ethz.ch"}
+]
+requires-python = ">=3.13"
+dependencies = [
+    "sqlalchemy (>=2.0.48,<3.0.0)",
+    "alembic (>=1.18.4,<2.0.0)",
+    "psycopg (>=3.3.3,<4.0.0)",
+    "asyncpg (>=0.31.0,<0.32.0)"
+]
+
+[dependency-groups]
+dev = [
+    "ruff (>=0.15.7,<0.16.0)",
+    "mypy (>=1.19.1,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

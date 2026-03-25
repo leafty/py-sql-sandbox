@@ -1,0 +1,19 @@
+{
+	"name": "Sandbox devcontainer",
+	"dockerComposeFile": "docker-compose.yml",
+	"service": "sandbox",
+	"containerUser": "root",
+	"workspaceFolder": "/workspace",
+	"shutdownAction": "stopCompose",
+	"features": {
+		"ghcr.io/devcontainers-extra/features/poetry:2": {}
+	},
+	"postCreateCommand": "poetry install --with dev",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-python.python"
+			]
+		}
+	}
+}
